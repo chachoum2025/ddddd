@@ -1,0 +1,85 @@
+:root {
+  --primary-color: #b5723b;
+  --secondary-color: #8b573a;
+  --background-color: #e0c4af;
+  --white: #fff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: #2c2c2c;
+  margin: 0;
+  padding: 1rem;
+}
+
+/* Bouton retour */
+.top-return {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.top-return a {
+  text-decoration: none;
+  color: var(--white);
+  background: linear-gradient(90deg, #b5723b, #8b573a);
+  padding: 0.7rem 1.5rem;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.top-return a:hover {
+  background: linear-gradient(90deg, #8b573a, #b5723b);
+  transform: scale(1.05);
+}
+
+header {
+  text-align: center;
+  padding-top: 4rem;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: var(--primary-color);
+}
+
+header p {
+  color: #4a4a4a;
+  font-size: 1.1rem;
+}
+
+main {
+  max-width: 800px;
+  margin: auto;
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+.room-section {
+  margin-bottom: 2rem;
+}
+
+.room-section h2 {
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+}
+
+.room-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #666;
+}

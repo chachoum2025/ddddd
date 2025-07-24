@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quiz de style déco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+
+  <!-- Bouton retour -->
+  <div class="top-return">
+    <a href="services.html">← Retour aux services</a>
+  </div>
+
+  <header>
+    <h1>Quel est votre style déco idéal ?</h1>
+    <p>Répondez à quelques questions pour le découvrir !</p>
+  </header>
+
+  <main>
+    <form id="quiz-form">
+      <div class="quiz-question">
+        <h2>1. Quelle ambiance préférez-vous ?</h2>
+        <label><input type="radio" name="q1" value="scandinave"> Lumineuse et minimaliste</label>
+        <label><input type="radio" name="q1" value="boheme"> Chaleureuse et bohème</label>
+        <label><input type="radio" name="q1" value="industriel"> Moderne et industrielle</label>
+      </div>
+
+      <div class="quiz-question">
+        <h2>2. Quel matériau vous attire le plus ?</h2>
+        <label><input type="radio" name="q2" value="scandinave"> Bois clair</label>
+        <label><input type="radio" name="q2" value="boheme"> Rotin et tissus</label>
+        <label><input type="radio" name="q2" value="industriel"> Métal et béton</label>
+      </div>
+
+      <div class="quiz-question">
+        <h2>3. Quelle couleur préférez-vous ?</h2>
+        <label><input type="radio" name="q3" value="scandinave"> Blanc cassé / gris doux</label>
+        <label><input type="radio" name="q3" value="boheme"> Terre cuite / ocre</label>
+        <label><input type="radio" name="q3" value="industriel"> Noir / gris foncé</label>
+      </div>
+
+      <button type="submit">Voir mon style déco</button>
+    </form>
+
+    <div id="result" class="quiz-result"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 DecoArt - Tous droits réservés</p>
+  </footer>
+
+  <script>
+    document.getElementById('quiz-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const answers = ['q1', 'q2', 'q3'];
+      const scores = { scandinave: 0, boheme: 0, industriel: 0 };
+
+      answers.forEach(q => {
+        const val = document.querySelector('input[name="' + q + '"]:checked');
+        if (val) scores[val.value]++;
+      });
+
+      let resultText = '';
+      const max = Math.max(...Object.values(scores));
+      const style = Object.keys(scores).find(k => scores[k] === max);
+
+      if (style === 'scandinave') {
+        resultText = "🌿 Votre style est **Scandinave** : clair, épuré et naturel.";
+      } else if (style === 'boheme') {
+        resultText = "🪵 Votre style est **Bohème** : chaleureux, coloré et décontracté.";
+      } else if (style === 'industriel') {
+        resultText = "🏭 Votre style est **Industriel** : moderne, brut et fonctionnel.";
+      } else {
+        resultText = "Merci de répondre à toutes les questions pour découvrir votre style.";
+      }
+
+      document.getElementById('result').innerHTML = `<p>${resultText}</p>`;
+    });
+  </script>
+
+</body>
+</html>

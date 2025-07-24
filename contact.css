@@ -1,0 +1,111 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f2ebe7 0%, #e4c8b1 100%);
+  color: #2c2c2c;
+}
+
+section.contact-form {
+  max-width: 650px;
+  margin: 3em auto;
+  background-color: #ffffffcc;
+  padding: 2.5em 2em;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+section.contact-form:hover {
+  transform: scale(1.01);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+  color: #3a2f28;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 1em;
+  margin-bottom: 1.2em;
+  border: 2px solid #b5723b;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 1em;
+  background-color: #fdf7f2;
+  color: #2c2c2c;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #8b573a;
+  box-shadow: 0 0 8px rgba(181, 114, 59, 0.4);
+  outline: none;
+  background-color: #fff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8b573a;
+  font-style: italic;
+}
+
+button {
+  background: linear-gradient(90deg, #b5723b, #8b573a);
+  color: white;
+  padding: 1em 2.5em;
+  border: none;
+  border-radius: 50px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 15px rgba(139, 87, 58, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #8b573a, #b5723b);
+  transform: scale(1.05);
+}
+
+p#resultat {
+  font-weight: bold;
+  text-align: center;
+  margin-top: 1.5em;
+  color: #a85e2c;
+  font-size: 1.1em;
+}
+
+/* === BOUTON RETOUR À L'ACCUEIL (haut gauche) === */
+.top-return {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+
+.top-return a {
+  background: linear-gradient(90deg, #b5723b, #8b573a);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 40px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(139, 87, 58, 0.3);
+  transition: transform 0.2s ease, background 0.3s ease;
+  display: inline-block;
+}
+
+.top-return a:hover {
+  background: linear-gradient(90deg, #8b573a, #b5723b);
+  transform: scale(1.05);
+}

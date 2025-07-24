@@ -1,0 +1,140 @@
+/* === RESET DE BASE === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2ebe7;
+  color: #2c2c2c;
+  line-height: 1.6;
+}
+
+/* === NAVIGATION === */
+nav {
+  background-color: #b5723b;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #f9d9bc;
+}
+
+/* === HEADER === */
+header {
+  text-align: center;
+  background-color: #d1a478;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #5a3d2c;
+}
+
+header p {
+  font-style: italic;
+  color: #382518;
+  margin-top: 0.5rem;
+}
+
+/* === SECTION ACCUEIL === */
+.Accueil {
+  text-align: center;
+  font-size: 2rem;
+  margin: 2rem 0 1rem;
+  color: #a85e2c;
+}
+ .texte {
+  background-color: #f5e4d8;       /* Fond doux pour mieux détacher du fond général */
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  border-left: 6px solid #b5723b;   /* Petite touche visuelle élégante */
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Ombre légère */
+  color: #3a2f28;
+}
+
+/* === IMAGE DESIGN === */
+.design {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.design img {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* === SECTION LIENS (STYLE MENU) === */
+.sec {
+  text-align: center;
+  background-color: #e4c8b1;
+  padding: 2rem 1rem;
+}
+
+.sec ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sec li {
+  margin: 1rem 0;
+}
+
+.sec a {
+  color: #5c3b26;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.sec a:hover {
+  color: #8b573a;
+}
+
+/* === FOOTER === */
+footer {
+  text-align: center;
+  background-color: #b5723b;
+  padding: 1rem;
+  margin-top: 3rem;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 768px) {
+  .texte {
+    padding: 1rem;
+  }
+
+  nav {
+    gap: 1rem;
+  }
+
+  .design img {
+    width: 90%;
+    height: auto;
+  }
+}
